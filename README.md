@@ -24,7 +24,7 @@ git apply --check /path/to/webrtc-android-network-freeze-fix/0001-android-async-
 git apply /path/to/webrtc-android-network-freeze-fix/0001-android-async-interface-enumeration.patch
 ```
 
-Rebuild the Android WebRTC artifact using the matching SDK/build configuration. See [webrtc-build m150.7871.10](https://github.com/webrtc-sdk/webrtc-build/releases/tag/m150.7871.10). No binaries are provided here.
+Rebuild the Android WebRTC artifact using the matching SDK/build configuration. See [webrtc-build m150.7871.10](https://github.com/webrtc-sdk/webrtc-build/releases/tag/m150.7871.10). Alternatively, download the tested experimental [ARM64-prefixed AAR from GitHub Releases](https://github.com/Boris7000/webrtc-android-network-freeze-fix/releases/tag/v150.7871.10-patch1), with SHA-256 and upstream license notices. Only the ARM64 native library is patched; other ABIs are unchanged. Replace the matching original `io.github.webrtc-sdk:android-prefixed:150.7871.10` AAR rather than including both. No local WebRTC source build is needed to use this binary.
 
 ## Validation and limitations
 
